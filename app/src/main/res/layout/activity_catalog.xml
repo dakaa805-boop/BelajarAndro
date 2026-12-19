@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAF6F0"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="72dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Katalog Karya C-Art"
+            android:textColor="#3E2C23"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="16dp"
+            android:text="Input data karya Digital / Asli, ukuran, harga, serta tema &amp; kategori"
+            android:textColor="#7D6B5D"
+            android:textSize="13sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFDF9"
+            android:elevation="3dp"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <EditText
+                android:id="@+id/etJudulArt"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:backgroundTint="#CBB8A3"
+                android:hint="Judul Karya"
+                android:inputType="textCapWords"
+                android:textColor="#3E2C23"
+                android:textColorHint="#9E8C7A"
+                android:textSize="14sp" />
+
+            <EditText
+                android:id="@+id/etJenisArt"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#CBB8A3"
+                android:hint="Tipe (Digital / Asli)"
+                android:inputType="textCapWords"
+                android:textColor="#3E2C23"
+                android:textColorHint="#9E8C7A"
+                android:textSize="14sp" />
+
+            <EditText
+                android:id="@+id/etUkuranArt"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#CBB8A3"
+                android:hint="Ukuran (contoh: A3 / 3000x4000px)"
+                android:inputType="text"
+                android:textColor="#3E2C23"
+                android:textColorHint="#9E8C7A"
+                android:textSize="14sp" />
+
+            <EditText
+                android:id="@+id/etHargaArt"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#CBB8A3"
+                android:hint="Harga (contoh: 150000)"
+                android:inputType="number"
+                android:textColor="#3E2C23"
+                android:textColorHint="#9E8C7A"
+                android:textSize="14sp" />
+
+            <EditText
+                android:id="@+id/etTemaKategori"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#CBB8A3"
+                android:hint="Tema &amp; Category (contoh: Fantasy / Ilustrasi)"
+                android:inputType="text"
+                android:textColor="#3E2C23"
+                android:textColorHint="#9E8C7A"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/btnTambahKatalog"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="16dp"
+                android:backgroundTint="#8C5843"
+                android:text="Simpan ke Katalog"
+                android:textColor="#FFFDF9"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnPilihKarya"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#EFE5D8"
+                android:text="Pilih Karya Terakhir"
+                android:textColor="#3E2C23"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvStatusPilihan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:background="#EFE5D8"
+            android:padding="12dp"
+            android:text="Karya terpilih: -"
+            android:textColor="#3E2C23"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvListKatalog"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:background="#FFFDF9"
+            android:elevation="2dp"
+            android:lineSpacingExtra="4dp"
+            android:padding="16dp"
+            android:text="Belum ada data art di katalog."
+            android:textColor="#3E2C23"
+            android:textSize="13sp" />
+    </LinearLayout>
+</ScrollView>

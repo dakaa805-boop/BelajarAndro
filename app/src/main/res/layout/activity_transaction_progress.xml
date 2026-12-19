@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAF6F0"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="72dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Transaksi &amp; Progress Desain"
+            android:textColor="#3E2C23"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="16dp"
+            android:text="Catat pesanan karya (Digital / Non-Digital) dan perbarui tahap pengerjaan"
+            android:textColor="#7D6B5D"
+            android:textSize="13sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFFDF9"
+            android:elevation="3dp"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <EditText
+                android:id="@+id/etJudulPesanan"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:backgroundTint="#CBB8A3"
+                android:hint="Judul Karya / Custom Desain"
+                android:inputType="textCapWords"
+                android:textColor="#3E2C23"
+                android:textColorHint="#9E8C7A"
+                android:textSize="14sp" />
+
+            <EditText
+                android:id="@+id/etTipeKarya"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#CBB8A3"
+                android:hint="Tipe (Digital / Non-Digital • Beli / Custom)"
+                android:inputType="text"
+                android:textColor="#3E2C23"
+                android:textColorHint="#9E8C7A"
+                android:textSize="14sp" />
+
+            <EditText
+                android:id="@+id/etNominal"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#CBB8A3"
+                android:hint="Nominal Transaksi (contoh: 250000)"
+                android:inputType="number"
+                android:textColor="#3E2C23"
+                android:textColorHint="#9E8C7A"
+                android:textSize="14sp" />
+
+            <EditText
+                android:id="@+id/etTahapProgress"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#CBB8A3"
+                android:hint="Tahap Progress (contoh: Sketsa / 40%)"
+                android:inputType="text"
+                android:textColor="#3E2C23"
+                android:textColorHint="#9E8C7A"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/btnCatatTransaksi"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="16dp"
+                android:backgroundTint="#8C5843"
+                android:text="Simpan Catatan &amp; Progress"
+                android:textColor="#FFFDF9"
+                android:textSize="14sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvDaftarCatatan"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="#FFFDF9"
+            android:elevation="2dp"
+            android:lineSpacingExtra="4dp"
+            android:padding="16dp"
+            android:text="Belum ada catatan transaksi &amp; progress."
+            android:textColor="#3E2C23"
+            android:textSize="13sp" />
+    </LinearLayout>
+</ScrollView>
